@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "name": "Вован",
+    "measurements": {
+      "chest": 33,
+      "waist": 30.5,
+      "hips": 30,
+      "height": 30.5,
+      "head": 30.5,
+      "updatedAt": "2026-12-09T20:00:35.347Z"
+    },
+    "addresses": [],
+    "favorites": [],
+    "bonus": 3585,
+    "settings": {
+      "orders": true,
+      "workshops": true,
+      "stock": true,
+      "news": false
+    },
+    "createdAt": "2026-12-09T19:47:29.718Z",
+    "email": "pipa@yandex.ru",
+    "salt": "6b4ab96ff4fc3779cb43dd9ec723a8bf",
+    "hash": "784ab07bd061e282d5f1c2cec64f23c21b1c123f167c8e53956456e30e5c8b8013c3ea72b6a73b00a9f2f871b21cbcb7c62a5451949668aafb16ca37dc115ac9",
+    "id": 1
+  }
+]

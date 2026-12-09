@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "id": 1,
+    "number": "ПС-2026-0001",
+    "userId": 1,
+    "contact": {
+      "name": "Вован",
+      "email": "pipa@yandex.ru",
+      "phone": "+7 921 222 12 12"
+    },
+    "delivery": {
+      "method": "pickup",
+      "address": "",
+      "city": ""
+    },
+    "payment": "card",
+    "paid": true,
+    "comment": "",
+    "items": [
+      {
+        "slug": "mundir-russkoj-pehoty-1809",
+        "name": {
+          "ru": "Мундир рядового пехотного полка, образца 1809",
+          "en": "Russian infantry private's coat, pattern of 1809"
+        },
+        "qty": 1,
+        "size": "48",
+        "color": "",
+        "price": 34500,
+        "sum": 34500,
+        "availability": "in_stock",
+        "leadDays": 3
+      },
+      {
+        "slug": "maket-ruzhya-charleville-1777",
+        "name": {
+          "ru": "Макет пехотного ружья Charleville модели 1777 (AN IX)",
+          "en": "Charleville Model 1777 (AN IX) musket — dummy replica"
+        },
+        "qty": 2,
+        "size": "",
+        "color": "",
+        "price": 18600,
+        "sum": 37200,
+        "availability": "in_stock",
+        "leadDays": 3
+      }
+    ],
+    "subtotal": 71700,
+    "clubDiscount": 0,
+    "promo": null,
+    "promoDiscount": 0,
+    "bonusUsed": 0,
+    "deliveryPrice": 0,
+    "total": 71700,
+    "leadDays": 0,
+    "status": "new",
+    "createdAt": "2026-12-09T19:57:54.180Z"
+  }
+]
