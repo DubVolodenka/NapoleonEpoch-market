@@ -1,0 +1,264 @@
+[
+  {
+    "id": 1,
+    "slug": "poshiv-polotnyanoj-rubahi",
+    "date": "2026-07-18",
+    "time": "11:00",
+    "durationHours": 6,
+    "format": "offline",
+    "level": "beginner",
+    "price": 4800,
+    "seats": 10,
+    "booked": 6,
+    "city": {
+      "ru": "Москва, мастерская на Пресне",
+      "en": "Moscow, Presnya workshop"
+    },
+    "teacher": {
+      "ru": "Анна Соколова, мастер-портной",
+      "en": "Anna Sokolova, master tailor"
+    },
+    "title": {
+      "ru": "Пошив льняной рубахи эпохи 1812 года",
+      "en": "Sewing a linen shirt of the 1812 era"
+    },
+    "summary": {
+      "ru": "Раскрой и ручные швы: за один день вы сошьёте рубаху для своего комплекта.",
+      "en": "Cutting and hand stitching: in one day you will sew a shirt for your kit."
+    },
+    "program": {
+      "ru": [
+        "Лекала по музейному образцу",
+        "Раскрой льна",
+        "Ручные швы и петли",
+        "Финишная отделка"
+      ],
+      "en": [
+        "Pattern from a museum original",
+        "Cutting linen",
+        "Hand seams and buttonholes",
+        "Finishing"
+      ]
+    },
+    "included": {
+      "ru": [
+        "Материалы",
+        "Нитки и иглы",
+        "Чай и обед"
+      ],
+      "en": [
+        "Materials",
+        "Thread and needles",
+        "Tea and lunch"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "slug": "rabota-s-kozhej-patrontash",
+    "date": "2026-08-08",
+    "time": "12:00",
+    "durationHours": 5,
+    "format": "offline",
+    "level": "intermediate",
+    "price": 5600,
+    "seats": 8,
+    "booked": 7,
+    "city": {
+      "ru": "Санкт-Петербург, кожевенная студия",
+      "en": "Saint Petersburg, leather studio"
+    },
+    "teacher": {
+      "ru": "Игорь Ветров, кожевник",
+      "en": "Igor Vetrov, leatherworker"
+    },
+    "title": {
+      "ru": "Работа с кожей: патронная сумка и перевязь",
+      "en": "Leatherwork: cartridge box and shoulder belt"
+    },
+    "summary": {
+      "ru": "Выкройка, прошивка и окрашивание кожи по технологиям начала XIX века.",
+      "en": "Pattern, stitching and dyeing of leather using early 19th century techniques."
+    },
+    "program": {
+      "ru": [
+        "Виды кож и дубления",
+        "Вырубка и скобление края",
+        "Седельный шов",
+        "Окраска и пропитка"
+      ],
+      "en": [
+        "Leather types and tanning",
+        "Cutting and edge burnishing",
+        "Saddle stitch",
+        "Dyeing and waxing"
+      ]
+    },
+    "included": {
+      "ru": [
+        "Кожа и фурнитура",
+        "Инструменты на время курса"
+      ],
+      "en": [
+        "Leather and hardware",
+        "Tools for the duration"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "slug": "stroevaya-podgotovka-1812",
+    "date": "2026-08-22",
+    "time": "10:00",
+    "durationHours": 4,
+    "format": "offline",
+    "level": "beginner",
+    "price": 2900,
+    "seats": 24,
+    "booked": 11,
+    "city": {
+      "ru": "Москва, Парк Победы",
+      "en": "Moscow, Victory Park"
+    },
+    "teacher": {
+      "ru": "Сергей Орлов, инструктор клуба",
+      "en": "Sergey Orlov, club instructor"
+    },
+    "title": {
+      "ru": "Строевая подготовка по уставу 1811 года",
+      "en": "Drill by the regulations of 1811"
+    },
+    "summary": {
+      "ru": "Ружейные приёмы, построения и движение в шеренге с макетами ружей.",
+      "en": "Manual of arms, formations and line movement with dummy muskets."
+    },
+    "program": {
+      "ru": [
+        "Стойки и повороты",
+        "Ружейные приёмы",
+        "Шеренга и колонна",
+        "Команды и сигналы"
+      ],
+      "en": [
+        "Stances and turns",
+        "Manual of arms",
+        "Line and column",
+        "Commands and signals"
+      ]
+    },
+    "included": {
+      "ru": [
+        "Макеты ружей на время занятия",
+        "Раздаточный материал"
+      ],
+      "en": [
+        "Dummy muskets for the session",
+        "Handouts"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "slug": "onlajn-uhod-za-snaryazheniem",
+    "date": "2026-07-04",
+    "time": "19:00",
+    "durationHours": 2,
+    "format": "online",
+    "level": "beginner",
+    "price": 900,
+    "seats": 60,
+    "booked": 38,
+    "city": {
+      "ru": "Онлайн (Zoom)",
+      "en": "Online (Zoom)"
+    },
+    "teacher": {
+      "ru": "Игорь Ветров, кожевник",
+      "en": "Igor Vetrov, leatherworker"
+    },
+    "title": {
+      "ru": "Уход за кожей, сукном и латунью",
+      "en": "Care of leather, wool and brass"
+    },
+    "summary": {
+      "ru": "Как хранить и чистить форму и снаряжение, чтобы они служили годами.",
+      "en": "How to store and clean uniforms and gear so they last for years."
+    },
+    "program": {
+      "ru": [
+        "Чистка сукна",
+        "Пропитка кожи",
+        "Латунь без царапин",
+        "Хранение зимой"
+      ],
+      "en": [
+        "Cleaning wool",
+        "Waxing leather",
+        "Scratch-free brass",
+        "Winter storage"
+      ]
+    },
+    "included": {
+      "ru": [
+        "Запись трансляции",
+        "PDF-памятка"
+      ],
+      "en": [
+        "Recording",
+        "PDF cheat-sheet"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "slug": "onlajn-istoriya-byta-armii",
+    "date": "2026-09-12",
+    "time": "18:30",
+    "durationHours": 3,
+    "format": "online",
+    "level": "advanced",
+    "price": 1500,
+    "seats": 40,
+    "booked": 40,
+    "city": {
+      "ru": "Онлайн (Zoom)",
+      "en": "Online (Zoom)"
+    },
+    "teacher": {
+      "ru": "Дмитрий Лаврентьев, историк",
+      "en": "Dmitry Lavrentyev, historian"
+    },
+    "title": {
+      "ru": "История быта армии 1812 года: паёк, лагерь, дорога",
+      "en": "Daily life of the 1812 army: rations, camp, road"
+    },
+    "summary": {
+      "ru": "Что ели, как стояли лагерем и что носили в ранце — по мемуарам и приказам.",
+      "en": "What soldiers ate, how they camped and what they carried — from memoirs and orders."
+    },
+    "program": {
+      "ru": [
+        "Паёк и приготовление пищи",
+        "Устройство лагеря",
+        "Содержимое ранца",
+        "Работа с мемуарами"
+      ],
+      "en": [
+        "Rations and cooking",
+        "Camp layout",
+        "Contents of the pack",
+        "Working with memoirs"
+      ]
+    },
+    "included": {
+      "ru": [
+        "Список литературы",
+        "Запись трансляции"
+      ],
+      "en": [
+        "Reading list",
+        "Recording"
+      ]
+    }
+  }
+]

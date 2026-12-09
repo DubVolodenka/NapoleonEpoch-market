@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1, "slug": "kak-sobrat-komplekt-reenaktora", "category": "guide", "date": "2026-10-12", "readMinutes": 8,
+    "title": { "ru": "Как собрать первый комплект реконструктора пехоты 1812 года", "en": "How to build your first 1812 infantry reenactor kit" },
+    "excerpt": { "ru": "Пошаговый гайд: что покупать в первую очередь, на чём можно сэкономить и какие ошибки совершают новички.", "en": "A step-by-step guide: what to buy first, where to save and what beginners get wrong." },
+    "body": {
+      "ru": [
+        "Первый комплект — это не всё сразу. Начните с силуэта: мундир, панталоны, головной убор. Остальное докупается по мере участия в мероприятиях.",
+        "## Шаг 1. Выберите армию и год",
+        "От выбора зависит весь комплект. Определитесь с кампанией: форма 1805 и 1812 года заметно различается. Если ваш клуб уже определился с образом — следуйте единому стандарту.",
+        "## Шаг 2. Основа: мундир, панталоны, обувь",
+        "Не экономьте на сукне: тонкая ткань быстро теряет форму. Обувь выбирайте кожаную, на низком каблуке, без резиновой подошвы.",
+        "## Шаг 3. Снаряжение",
+        "Ранец, патронная сумка, перевязь и фляга. Здесь допустимы упрощённые варианты для первых фестивалей, но кожа и размеры должны быть историчными.",
+        "## Шаг 4. Проверьте комплект",
+        "Закажите консультацию по историчности или воспользуйтесь конструктором «Собери образ» — он подскажет недостающие предметы."
+      ],
+      "en": [
+        "Your first kit does not have to be complete. Start with the silhouette: coat, trousers, headwear. The rest can be added as you attend events.",
+        "## Step 1. Choose the army and year",
+        "Everything depends on this choice. Decide on the campaign: the uniform of 1805 differs noticeably from that of 1812. If your club has a standard look, follow it.",
+        "## Step 2. The base: coat, trousers, footwear",
+        "Do not save on cloth: thin fabric loses its shape fast. Choose leather shoes with a low heel and no rubber sole.",
+        "## Step 3. Equipment",
+        "Pack, cartridge box, belt and canteen. Simplified versions are fine for your first festivals, but leather and dimensions should be period-correct.",
+        "## Step 4. Check your kit",
+        "Book an authenticity consultation or use the «Build your look» tool to see what is missing."
+      ]
+    }
+  },
+  {
+    "id": 2, "slug": "russkij-mundir-obrazca-1809", "category": "history", "date": "2026-09-05", "readMinutes": 6,
+    "title": { "ru": "Русский мундир образца 1809 года: от приказа до швов", "en": "The Russian coat of 1809: from order to stitching" },
+    "excerpt": { "ru": "Как менялась форма пехоты накануне войны 1812 года и по каким признакам отличить образец 1809-го.", "en": "How infantry dress changed on the eve of the 1812 war and how to recognise the 1809 pattern." },
+    "body": {
+      "ru": [
+        "Реформа обмундирования 1808–1809 годов упростила крой и унифицировала цвета. Однобортный тёмно-зелёный мундир заменил более ранние образцы.",
+        "## Ключевые признаки",
+        "Высокий стоячий воротник с цветным выпушками, обшлага «с клапаном» у некоторых полков, медные пуговицы с полковым номером на гладких поверхностях.",
+        "## Источники",
+        "Изображения А. Орловского, описания в приказах военного министра и сохранившиеся экземпляры в музейных собраниях. При пошиве мы опираемся на лекала, снятые с музейных предметов."
+      ],
+      "en": [
+        "The clothing reform of 1808–1809 simplified the cut and unified colours. A single-breasted dark-green coat replaced earlier patterns.",
+        "## Key features",
+        "A high standing collar with coloured piping, cuff flaps in some regiments, and copper buttons with the regimental number on plain surfaces.",
+        "## Sources",
+        "Plates by A. Orlovsky, orders of the Minister of War and surviving museum pieces. When tailoring we rely on patterns taken from museum objects."
+      ]
+    }
+  },
+  {
+    "id": 3, "slug": "razbor-istochnika-planshety-rozenberga", "category": "sources", "date": "2026-08-14", "readMinutes": 7,
+    "title": { "ru": "Разбор источника: как читать иконографию мундира", "en": "Source review: how to read uniform iconography" },
+    "excerpt": { "ru": "Почему планшеты и гравюры нужно сверять с экземплярами и приказами — и что делать, если они расходятся.", "en": "Why plates and engravings must be checked against surviving pieces and orders — and what to do when they disagree." },
+    "body": {
+      "ru": [
+        "Гравюры и акварели создавались для красоты, а не для лекал. Один и тот же мундир на двух рисунках может отличаться формой клапанов или числом пуговиц.",
+        "## Три слоя проверки",
+        "1. Нормативный: приказы, уставы и описания обмундирования.",
+        "2. Вещественный: сохранившиеся предметы в музеях.",
+        "3. Изобразительный: гравюры, акварели, прижизненные портреты.",
+        "## Что делать при расхождениях",
+        "Приоритет у экземпляров, за ними — нормативные документы. Если данных мало, указывайте это в карточке реконструкции."
+      ],
+      "en": [
+        "Engravings and watercolours were made to be beautiful, not to serve as patterns. The same coat in two pictures may differ in flap shape or button count.",
+        "## Three layers of checking",
+        "1. Normative: orders, regulations and clothing descriptions.",
+        "2. Material: surviving pieces in museums.",
+        "3. Pictorial: engravings, watercolours, contemporary portraits.",
+        "## When sources disagree",
+        "Surviving pieces take priority, followed by normative documents. If data is scarce, say so in your impression notes."
+      ]
+    }
+  },
+  {
+    "id": 4, "slug": "uhod-za-formoj-posle-sezona", "category": "guide", "date": "2026-10-28", "readMinutes": 5,
+    "title": { "ru": "Уход за формой после сезона: сукно, кожа, латунь", "en": "Post-season care: wool, leather, brass" },
+    "excerpt": { "ru": "Как почистить, просушить и сохранить комплект до весны.", "en": "How to clean, dry and store your kit until spring." },
+    "body": {
+      "ru": [
+        "Не стирайте мундир в машинке. Сухая чистка щёткой и проветривание — основной способ ухода за сукном.",
+        "## Кожа",
+        "Очистите от грязи влажной тканью, высушите при комнатной температуре и нанесите воск или жир. Не сушите у батареи.",
+        "## Латунь",
+        "Протирайте мягкой тканью и специальной пастой без абразива, чтобы не стирать рельеф.",
+        "## Хранение",
+        "Храните форму на широких плечиках в хлопковом чехле. Добавьте кедровые вкладыши от моли."
+      ],
+      "en": [
+        "Do not machine-wash your coat. Brushing and airing is the main way to care for wool cloth.",
+        "## Leather",
+        "Wipe off dirt with a damp cloth, dry at room temperature and apply wax or grease. Never dry it by a radiator.",
+        "## Brass",
+        "Polish with a soft cloth and a non-abrasive paste so the relief is not worn away.",
+        "## Storage",
+        "Keep uniforms on wide hangers in cotton covers. Add cedar blocks against moths."
+      ]
+    }
+  },
+  {
+    "id": 5, "slug": "kavalerijskie-sabli-nachala-xix-veka", "category": "history", "date": "2026-07-19", "readMinutes": 6,
+    "title": { "ru": "Кавалерийские сабли и палаши начала XIX века", "en": "Cavalry sabres and swords of the early 19th century" },
+    "excerpt": { "ru": "Чем отличалась сабля лёгкой кавалерии от палаша тяжёлой и как выбирать макет для фестиваля.", "en": "How a light cavalry sabre differed from a heavy cavalry sword and how to choose a festival replica." },
+    "body": {
+      "ru": [
+        "Лёгкая кавалерия — гусары и егеря — использовала изогнутую саблю для рубящих ударов. Тяжёлая кавалерия — кирасиры и драгуны — предпочитала прямой клинок для укола.",
+        "## Макеты и безопасность",
+        "Мы изготавливаем макеты с затупленным клинком и толщиной кромки 3 мм. Они подходят для строевых упражнений, но не являются оружием. Продаются лицам от 18 лет.",
+        "## Как выбрать",
+        "Ориентируйтесь на армию и род войск: для французского гусара — сабля AN XI, для русского драгуна — палаш образца 1798 года."
+      ],
+      "en": [
+        "Light cavalry — hussars and chasseurs — used a curved sabre for cutting. Heavy cavalry — cuirassiers and dragoons — preferred a straight blade for thrusting.",
+        "## Replicas and safety",
+        "We make replicas with a blunt blade and a 3 mm edge. They are suitable for drill but are not weapons. Sold to persons 18+.",
+        "## How to choose",
+        "Follow your army and branch: for a French hussar, the AN XI sabre; for a Russian dragoon, the pattern of 1798 sword."
+      ]
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1, "slug": "borodino", "date": "2027-02-27", "endDate": "2027-02-28", "kind": "festival", "armies": ["russia", "france"],
+    "title": { "ru": "Зимняя реконструкция «Малоярославец — Красный»", "en": "Winter reenactment «Maloyaroslavets — Krasny»" },
+    "place": { "ru": "Калужская область, Россия", "en": "Kaluga region, Russia" },
+    "text": { "ru": "Зимний фестиваль по мотивам отступления Великой армии. Шинели и тёплые комплекты обязательны.", "en": "A winter festival about the retreat of the Grande Armée. Greatcoats and warm kits are required." }
+  },
+  {
+    "id": 2, "slug": "waterloo", "date": "2027-06-18", "endDate": "2027-06-20", "kind": "festival", "armies": ["britain", "france", "prussia"],
+    "title": { "ru": "Ватерлоо: годовщина битвы", "en": "Waterloo: battle anniversary" },
+    "place": { "ru": "Ватерлоо, Бельгия", "en": "Waterloo, Belgium" },
+    "text": { "ru": "Международная реконструкция с лагерями трёх армий, парадами и тактическими показами.", "en": "An international reenactment with camps of three armies, parades and tactical displays." }
+  },
+  {
+    "id": 3, "slug": "borodino-field", "date": "2027-09-04", "endDate": "2027-09-05", "kind": "festival", "armies": ["russia", "france"],
+    "title": { "ru": "Бородинское поле — день битвы", "en": "Borodino Field — day of the battle" },
+    "place": { "ru": "Бородино, Московская область", "en": "Borodino, Moscow region" },
+    "text": { "ru": "Крупнейший военно-исторический фестиваль России: тысячи участников и показ главных эпизодов сражения.", "en": "Russia's largest military-history festival: thousands of participants and key episodes of the battle." }
+  },
+  {
+    "id": 4, "slug": "austerlitz", "date": "2027-12-04", "endDate": "2027-12-05", "kind": "reconstruction", "armies": ["france", "russia", "austria"],
+    "title": { "ru": "Аустерлиц: Битва трёх императоров", "en": "Austerlitz: Battle of the Three Emperors" },
+    "place": { "ru": "Славков-у-Брно, Чехия", "en": "Slavkov u Brna, Czechia" },
+    "text": { "ru": "Крупная реконструкция на Праценских высотах. Зимний комплект и тёплые гетры настоятельно рекомендуются.", "en": "A major reenactment on the Pratzen Heights. Winter kit and warm gaiters strongly recommended." }
+  },
+  {
+    "id": 5, "slug": "leipzig", "date": "2027-10-16", "endDate": "2027-10-18", "kind": "reconstruction", "armies": ["prussia", "russia", "austria", "france"],
+    "title": { "ru": "Лейпциг: Битва народов", "en": "Leipzig: Battle of the Nations" },
+    "place": { "ru": "Лейпциг, Германия", "en": "Leipzig, Germany" },
+    "text": { "ru": "Одно из самых массовых мероприятий эпохи с участием клубов из десятков стран.", "en": "One of the biggest events of the period with clubs from dozens of countries." }
+  },
+  {
+    "id": 6, "slug": "club-weekend", "date": "2027-05-22", "endDate": "2027-05-23", "kind": "festival", "armies": ["russia", "france", "britain", "prussia", "austria"],
+    "title": { "ru": "Открытый лагерь реконструкторов", "en": "Open reenactors' camp" },
+    "place": { "ru": "Подмосковье, Россия", "en": "Moscow region, Russia" },
+    "text": { "ru": "Выходные для новичков: строевая подготовка, мастер-классы и примерка комплектов.", "en": "A weekend for beginners: drill, workshops and kit fittings." }
+  }
+]

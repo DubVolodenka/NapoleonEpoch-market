@@ -1,0 +1,5 @@
+[
+  { "code": "EMPIRE10", "type": "percent", "value": 10, "minTotal": 5000, "description": { "ru": "Скидка 10% на заказ от 5 000 ₽", "en": "10% off orders over 5,000 ₽" } },
+  { "code": "VIVAT", "type": "fixed", "value": 1500, "minTotal": 15000, "description": { "ru": "Скидка 1 500 ₽ на заказ от 15 000 ₽", "en": "1,500 ₽ off orders over 15,000 ₽" } },
+  { "code": "WELCOME", "type": "percent", "value": 5, "minTotal": 0, "description": { "ru": "Скидка 5% на первый заказ", "en": "5% off your first order" } }
+]

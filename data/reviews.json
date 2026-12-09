@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "target": "mundir-russkoj-pehoty-1809",
+    "targetType": "product",
+    "name": "Алексей К.",
+    "rating": 5,
+    "date": "2026-05-14",
+    "status": "approved",
+    "photo": true,
+    "text": {
+      "ru": "Мундир сел идеально, сукно плотное и пахнет настоящей шерстью. Отлично смотрится на фестивале, коллеги спрашивали, где шили.",
+      "en": "The coat fits perfectly, the cloth is dense and smells like real wool. Looked great at the festival; fellow members asked where it was made."
+    }
+  },
+  {
+    "id": 2,
+    "target": "individualnyj-poshiv",
+    "targetType": "service",
+    "name": "Клуб «Семёновцы»",
+    "rating": 5,
+    "date": "2026-04-02",
+    "status": "approved",
+    "photo": true,
+    "text": {
+      "ru": "Заказали 12 мундиров для клуба. Мастер приехал на примерку, сроки выдержали, скидку для клуба применили сразу.",
+      "en": "We ordered 12 coats for our club. The master came for the fitting, deadlines were met and the club discount applied immediately."
+    }
+  },
+  {
+    "id": 3,
+    "target": "kiver-pehoty-1812",
+    "targetType": "product",
+    "name": "Дмитрий Л.",
+    "rating": 5,
+    "date": "2026-03-21",
+    "status": "approved",
+    "photo": false,
+    "text": {
+      "ru": "Кивер лёгкий, хорошо держит форму под дождём. Подкладка регулируется — подошёл с первого раза.",
+      "en": "Light kiver that holds its shape in the rain. The adjustable lining fitted on the first try."
+    }
+  },
+  {
+    "id": 4,
+    "target": "maket-ruzhya-charleville-1777",
+    "targetType": "product",
+    "name": "Максим Р.",
+    "rating": 4,
+    "date": "2026-02-11",
+    "status": "approved",
+    "photo": false,
+    "text": {
+      "ru": "Макет тяжёлый и очень похож на оригинал. Минус один — пришлось ждать подтверждения возраста, но это правильно.",
+      "en": "A heavy replica, very close to the original. One minus — I had to wait for age confirmation, but that is the right thing to do."
+    }
+  },
+  {
+    "id": 5,
+    "target": "poshiv-polotnyanoj-rubahi",
+    "targetType": "workshop",
+    "name": "Елена В.",
+    "rating": 5,
+    "date": "2026-01-18",
+    "status": "approved",
+    "photo": true,
+    "text": {
+      "ru": "Пришла новичком, ушла с готовой рубахой. Анна объясняла каждый шов и показывала оригиналы.",
+      "en": "I arrived a beginner and left with a finished shirt. Anna explained every seam and showed us originals."
+    }
+  },
+  {
+    "id": 6,
+    "target": "kozhanyj-ranec-havresac",
+    "targetType": "product",
+    "name": "Павел Н.",
+    "rating": 5,
+    "date": "2025-12-03",
+    "status": "approved",
+    "photo": false,
+    "text": {
+      "ru": "Ранец сделан по фото оригинала, лямки удобные даже после целого дня марша. Рекомендую для строгой историчности.",
+      "en": "The knapsack follows an original, and the straps are comfortable after a full day's march. Recommended for strict authenticity."
+    }
+  },
+  {
+    "id": 7,
+    "target": "konsultaciya-po-istorichnosti",
+    "targetType": "service",
+    "name": "Ирина Т.",
+    "rating": 5,
+    "date": "2025-11-20",
+    "status": "approved",
+    "photo": false,
+    "text": {
+      "ru": "Получила подробный отчёт с источниками и списком, что исправить в комплекте. Очень полезно перед фестивалем.",
+      "en": "I received a detailed report with sources and a list of fixes for my kit. Very useful before a festival."
+    }
+  }
+]

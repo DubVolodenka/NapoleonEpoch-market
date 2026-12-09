@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1, "slug": "individualnyj-poshiv", "priceFrom": 28000, "leadDays": 30, "icon": "tailor",
+    "title": { "ru": "Индивидуальный пошив по меркам", "en": "Made-to-measure tailoring" },
+    "summary": { "ru": "Мундир, колет, шинель или панталоны по вашим меркам и выбранному полку.", "en": "A coat, greatcoat or trousers cut to your measurements and chosen regiment." },
+    "description": { "ru": "Шьём по лекалам, снятым с музейных экземпляров. Выбираете армию, год, полк и материалы; после заявки мастер уточняет детали и присылает смету. Одна примерка включена в стоимость.", "en": "We cut from patterns taken from museum originals. You choose the army, year, regiment and materials; after your request the master confirms the details and sends a quote. One fitting is included." },
+    "features": { "ru": ["Лекала по музейным образцам", "Одна примерка включена", "Срок от 30 дней", "Подбор сукна и фурнитуры"], "en": ["Patterns from museum originals", "One fitting included", "From 30 days", "Cloth and trim selection"] }
+  },
+  {
+    "id": 2, "slug": "remont-i-restavraciya", "priceFrom": 2500, "leadDays": 10, "icon": "needle",
+    "title": { "ru": "Ремонт и реставрация формы", "en": "Repair and restoration" },
+    "summary": { "ru": "Починка швов, замена пуговиц и подкладки, перекраска сукна, подгонка по фигуре.", "en": "Seam repair, button and lining replacement, re-dyeing and refitting." },
+    "description": { "ru": "Возвращаем жизнь вещам после сезона. Принимаем форму любого производителя, оцениваем состояние по фотографиям и называем стоимость до начала работ.", "en": "We bring garments back after the season. Uniforms of any maker accepted; we assess condition from photos and quote before work begins." },
+    "features": { "ru": ["Оценка по фото за 1 день", "Замена фурнитуры", "Подгонка по фигуре", "Срок от 10 дней"], "en": ["Photo assessment in 1 day", "Hardware replacement", "Refitting", "From 10 days"] }
+  },
+  {
+    "id": 3, "slug": "konsultaciya-po-istorichnosti", "priceFrom": 3000, "leadDays": 2, "icon": "book",
+    "title": { "ru": "Консультация по историчности", "en": "Authenticity consultation" },
+    "summary": { "ru": "Проверим комплект на соответствие эпохе и поможем с источниками для клуба.", "en": "We'll check your kit against the period and help with sources for your club." },
+    "description": { "ru": "Онлайн-встреча на 60 минут: разбор вашего комплекта, подбор источников, рекомендации по доработке. Для клубов — аудит единого образа.", "en": "A 60-minute online meeting: review of your kit, source recommendations and improvement advice. For clubs — an audit of the unit's common look." },
+    "features": { "ru": ["60 минут онлайн", "Список источников", "Письменный отчёт", "Аудит для клубов"], "en": ["60 minutes online", "List of sources", "Written report", "Club audit"] }
+  }
+]
